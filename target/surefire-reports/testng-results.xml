@@ -1,0 +1,181 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testng-results ignored="0" total="33" passed="33" failed="0" skipped="0">
+  <reporter-output>
+  </reporter-output>
+  <suite started-at="2025-08-13T16:17:59 IST" name="API Suite" finished-at="2025-08-13T16:18:46 IST" duration-ms="46267">
+    <groups>
+    </groups>
+    <test started-at="2025-08-13T16:17:59 IST" name="ProductTest" finished-at="2025-08-13T16:18:19 IST" duration-ms="19429">
+      <class name="testcases.ProductTests">
+        <test-method is-config="true" signature="setup()[pri:0, instance:testcases.ProductTests@402c4085]" started-at="2025-08-13T16:18:00 IST" name="setup" finished-at="2025-08-13T16:18:00 IST" duration-ms="409" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- setup -->
+        <test-method signature="createProduct()[pri:0, instance:testcases.ProductTests@402c4085]" started-at="2025-08-13T16:18:00 IST" name="createProduct" finished-at="2025-08-13T16:18:09 IST" duration-ms="9052" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- createProduct -->
+        <test-method signature="deleteProduct()[pri:0, instance:testcases.ProductTests@402c4085]" started-at="2025-08-13T16:18:09 IST" name="deleteProduct" finished-at="2025-08-13T16:18:12 IST" duration-ms="2299" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- deleteProduct -->
+        <test-method signature="getAllProduct()[pri:0, instance:testcases.ProductTests@402c4085]" started-at="2025-08-13T16:18:12 IST" name="getAllProduct" finished-at="2025-08-13T16:18:13 IST" duration-ms="953" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- getAllProduct -->
+        <test-method signature="getDataByUsingLimit()[pri:0, instance:testcases.ProductTests@402c4085]" started-at="2025-08-13T16:18:13 IST" name="getDataByUsingLimit" finished-at="2025-08-13T16:18:14 IST" duration-ms="1299" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- getDataByUsingLimit -->
+        <test-method signature="getProductByAscOrder()[pri:0, instance:testcases.ProductTests@402c4085]" started-at="2025-08-13T16:18:14 IST" name="getProductByAscOrder" finished-at="2025-08-13T16:18:15 IST" duration-ms="963" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- getProductByAscOrder -->
+        <test-method signature="getProductByCatagories()[pri:0, instance:testcases.ProductTests@402c4085]" started-at="2025-08-13T16:18:15 IST" name="getProductByCatagories" finished-at="2025-08-13T16:18:16 IST" duration-ms="825" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- getProductByCatagories -->
+        <test-method signature="getProductByCatagoriesElectronic()[pri:0, instance:testcases.ProductTests@402c4085]" started-at="2025-08-13T16:18:16 IST" name="getProductByCatagoriesElectronic" finished-at="2025-08-13T16:18:17 IST" duration-ms="936" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- getProductByCatagoriesElectronic -->
+        <test-method signature="getProductByDescOrder()[pri:0, instance:testcases.ProductTests@402c4085]" started-at="2025-08-13T16:18:17 IST" name="getProductByDescOrder" finished-at="2025-08-13T16:18:17 IST" duration-ms="848" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- getProductByDescOrder -->
+        <test-method signature="getSinelProductById()[pri:0, instance:testcases.ProductTests@402c4085]" started-at="2025-08-13T16:18:17 IST" name="getSinelProductById" finished-at="2025-08-13T16:18:18 IST" duration-ms="784" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- getSinelProductById -->
+        <test-method signature="updateProduct()[pri:0, instance:testcases.ProductTests@402c4085]" started-at="2025-08-13T16:18:18 IST" name="updateProduct" finished-at="2025-08-13T16:18:19 IST" duration-ms="587" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- updateProduct -->
+      </class> <!-- testcases.ProductTests -->
+    </test> <!-- ProductTest -->
+    <test started-at="2025-08-13T16:18:19 IST" name="UserTest" finished-at="2025-08-13T16:18:31 IST" duration-ms="11997">
+      <class name="testcases.UsersTests">
+        <test-method is-config="true" signature="setup()[pri:0, instance:testcases.UsersTests@6f53b8a]" started-at="2025-08-13T16:18:19 IST" name="setup" finished-at="2025-08-13T16:18:19 IST" duration-ms="1" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- setup -->
+        <test-method signature="createUser()[pri:0, instance:testcases.UsersTests@6f53b8a]" started-at="2025-08-13T16:18:19 IST" name="createUser" finished-at="2025-08-13T16:18:22 IST" duration-ms="2834" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- createUser -->
+        <test-method signature="deleteUser()[pri:0, instance:testcases.UsersTests@6f53b8a]" started-at="2025-08-13T16:18:22 IST" name="deleteUser" finished-at="2025-08-13T16:18:24 IST" duration-ms="1888" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- deleteUser -->
+        <test-method signature="testGetAllTheUsers()[pri:0, instance:testcases.UsersTests@6f53b8a]" started-at="2025-08-13T16:18:24 IST" name="testGetAllTheUsers" finished-at="2025-08-13T16:18:25 IST" duration-ms="955" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- testGetAllTheUsers -->
+        <test-method signature="testGetUserByID()[pri:0, instance:testcases.UsersTests@6f53b8a]" started-at="2025-08-13T16:18:25 IST" name="testGetUserByID" finished-at="2025-08-13T16:18:27 IST" duration-ms="1893" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- testGetUserByID -->
+        <test-method signature="testGetUserWithLimit()[pri:0, instance:testcases.UsersTests@6f53b8a]" started-at="2025-08-13T16:18:27 IST" name="testGetUserWithLimit" finished-at="2025-08-13T16:18:29 IST" duration-ms="2008" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- testGetUserWithLimit -->
+        <test-method signature="testGetUserWithOrder()[pri:0, instance:testcases.UsersTests@6f53b8a]" started-at="2025-08-13T16:18:29 IST" name="testGetUserWithOrder" finished-at="2025-08-13T16:18:30 IST" duration-ms="747" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- testGetUserWithOrder -->
+        <test-method signature="testGetUserWithOrderasc()[pri:0, instance:testcases.UsersTests@6f53b8a]" started-at="2025-08-13T16:18:30 IST" name="testGetUserWithOrderasc" finished-at="2025-08-13T16:18:30 IST" duration-ms="919" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- testGetUserWithOrderasc -->
+        <test-method signature="updateUser()[pri:0, instance:testcases.UsersTests@6f53b8a]" started-at="2025-08-13T16:18:30 IST" name="updateUser" finished-at="2025-08-13T16:18:31 IST" duration-ms="716" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- updateUser -->
+      </class> <!-- testcases.UsersTests -->
+    </test> <!-- UserTest -->
+    <test started-at="2025-08-13T16:18:31 IST" name="CartTest" finished-at="2025-08-13T16:18:40 IST" duration-ms="9211">
+      <class name="testcases.CartTests">
+        <test-method is-config="true" signature="setup()[pri:0, instance:testcases.CartTests@3de8f619]" started-at="2025-08-13T16:18:31 IST" name="setup" finished-at="2025-08-13T16:18:31 IST" duration-ms="0" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- setup -->
+        <test-method signature="CreateCart()[pri:0, instance:testcases.CartTests@3de8f619]" started-at="2025-08-13T16:18:31 IST" name="CreateCart" finished-at="2025-08-13T16:18:32 IST" duration-ms="978" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- CreateCart -->
+        <test-method signature="DeleteCart()[pri:0, instance:testcases.CartTests@3de8f619]" started-at="2025-08-13T16:18:32 IST" name="DeleteCart" finished-at="2025-08-13T16:18:33 IST" duration-ms="701" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- DeleteCart -->
+        <test-method signature="UpdateCart()[pri:0, instance:testcases.CartTests@3de8f619]" started-at="2025-08-13T16:18:33 IST" name="UpdateCart" finished-at="2025-08-13T16:18:35 IST" duration-ms="2296" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- UpdateCart -->
+        <test-method signature="getAlllItems()[pri:0, instance:testcases.CartTests@3de8f619]" started-at="2025-08-13T16:18:35 IST" name="getAlllItems" finished-at="2025-08-13T16:18:36 IST" duration-ms="695" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- getAlllItems -->
+        <test-method signature="getItemsFromId()[pri:0, instance:testcases.CartTests@3de8f619]" started-at="2025-08-13T16:18:36 IST" name="getItemsFromId" finished-at="2025-08-13T16:18:37 IST" duration-ms="735" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- getItemsFromId -->
+        <test-method signature="getItemsFromUserId()[pri:0, instance:testcases.CartTests@3de8f619]" started-at="2025-08-13T16:18:37 IST" name="getItemsFromUserId" finished-at="2025-08-13T16:18:37 IST" duration-ms="791" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- getItemsFromUserId -->
+        <test-method signature="getItemsWithLimit()[pri:0, instance:testcases.CartTests@3de8f619]" started-at="2025-08-13T16:18:37 IST" name="getItemsWithLimit" finished-at="2025-08-13T16:18:38 IST" duration-ms="670" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- getItemsWithLimit -->
+        <test-method signature="getItemsWithdAsc()[pri:0, instance:testcases.CartTests@3de8f619]" started-at="2025-08-13T16:18:38 IST" name="getItemsWithdAsc" finished-at="2025-08-13T16:18:39 IST" duration-ms="653" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- getItemsWithdAsc -->
+        <test-method signature="getItemsWithdDsc()[pri:0, instance:testcases.CartTests@3de8f619]" started-at="2025-08-13T16:18:39 IST" name="getItemsWithdDsc" finished-at="2025-08-13T16:18:40 IST" duration-ms="788" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- getItemsWithdDsc -->
+        <test-method signature="getItemsWithinRange()[pri:0, instance:testcases.CartTests@3de8f619]" started-at="2025-08-13T16:18:40 IST" name="getItemsWithinRange" finished-at="2025-08-13T16:18:40 IST" duration-ms="869" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- getItemsWithinRange -->
+      </class> <!-- testcases.CartTests -->
+    </test> <!-- CartTest -->
+    <test started-at="2025-08-13T16:18:40 IST" name="AuthTest" finished-at="2025-08-13T16:18:43 IST" duration-ms="2487">
+      <class name="testcases.LoginTests">
+        <test-method is-config="true" signature="setup()[pri:0, instance:testcases.LoginTests@43f02ef2]" started-at="2025-08-13T16:18:40 IST" name="setup" finished-at="2025-08-13T16:18:40 IST" duration-ms="1" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- setup -->
+        <test-method signature="invalidTetstData()[pri:0, instance:testcases.LoginTests@43f02ef2]" started-at="2025-08-13T16:18:40 IST" name="invalidTetstData" finished-at="2025-08-13T16:18:42 IST" duration-ms="1622" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- invalidTetstData -->
+        <test-method signature="validTetstData()[pri:0, instance:testcases.LoginTests@43f02ef2]" started-at="2025-08-13T16:18:42 IST" name="validTetstData" finished-at="2025-08-13T16:18:43 IST" duration-ms="859" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- validTetstData -->
+      </class> <!-- testcases.LoginTests -->
+    </test> <!-- AuthTest -->
+    <test started-at="2025-08-13T16:18:43 IST" name="SchemaValidationTest" finished-at="2025-08-13T16:18:46 IST" duration-ms="2613">
+      <class name="testcases.SchemaValidation">
+        <test-method is-config="true" signature="setup()[pri:0, instance:testcases.SchemaValidation@48e1f6c7]" started-at="2025-08-13T16:18:43 IST" name="setup" finished-at="2025-08-13T16:18:43 IST" duration-ms="1" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- setup -->
+        <test-method signature="schemaValidationCart()[pri:0, instance:testcases.SchemaValidation@48e1f6c7]" started-at="2025-08-13T16:18:43 IST" name="schemaValidationCart" finished-at="2025-08-13T16:18:44 IST" duration-ms="1329" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- schemaValidationCart -->
+        <test-method signature="schemaValidationProduct()[pri:0, instance:testcases.SchemaValidation@48e1f6c7]" started-at="2025-08-13T16:18:44 IST" name="schemaValidationProduct" finished-at="2025-08-13T16:18:45 IST" duration-ms="556" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- schemaValidationProduct -->
+        <test-method signature="schemaValidationUser()[pri:0, instance:testcases.SchemaValidation@48e1f6c7]" started-at="2025-08-13T16:18:45 IST" name="schemaValidationUser" finished-at="2025-08-13T16:18:46 IST" duration-ms="718" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- schemaValidationUser -->
+      </class> <!-- testcases.SchemaValidation -->
+    </test> <!-- SchemaValidationTest -->
+  </suite> <!-- API Suite -->
+</testng-results>

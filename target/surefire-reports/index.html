@@ -1,0 +1,973 @@
+<!DOCTYPE html>
+
+<html>
+  <head>
+  <meta charset='utf-8'>
+  <title>TestNG reports</title>
+
+    <link type="text/css" href="testng-reports1.css" rel="stylesheet" id="ultra" />
+    <link type="text/css" href="testng-reports.css" rel="stylesheet" id="retro" disabled="false"/>
+    <script type="text/javascript" src="jquery-3.6.0.min.js"></script>
+    <script type="text/javascript" src="testng-reports.js"></script>
+    <script type="text/javascript" src="https://www.google.com/jsapi"></script>
+    <script type='text/javascript'>
+      google.load('visualization', '1', {packages:['table']});
+      google.setOnLoadCallback(drawTable);
+      var suiteTableInitFunctions = new Array();
+      var suiteTableData = new Array();
+    </script>
+    <!--
+      <script type="text/javascript" src="jquery-ui/js/jquery-ui-1.8.16.custom.min.js"></script>
+     -->
+  </head>
+
+  <body>    <div class="top-banner-root">
+      <span class="top-banner-title-font">Test results</span>
+      <button id="button" class="button">Switch Retro Theme</button> <!-- button -->
+      <br/>
+      <span class="top-banner-font-1">1 suite</span>
+    </div> <!-- top-banner-root -->
+    <div class="navigator-root">
+      <div class="navigator-suite-header">
+        <span>All suites</span>
+        <a href="#" title="Collapse/expand all the suites" class="collapse-all-link">
+          <img src="collapseall.gif" class="collapse-all-icon">
+          </img> <!-- collapse-all-icon -->
+        </a> <!-- collapse-all-link -->
+      </div> <!-- navigator-suite-header -->
+      <div class="suite">
+        <div class="rounded-window">
+          <div class="suite-header light-rounded-window-top">
+            <a href="#" panel-name="suite-API_Suite" class="navigator-link">
+              <span class="suite-name border-passed">API Suite</span>
+            </a> <!-- navigator-link -->
+          </div> <!-- suite-header light-rounded-window-top -->
+          <div class="navigator-suite-content">
+            <div class="suite-section-title">
+              <span>Info</span>
+            </div> <!-- suite-section-title -->
+            <div class="suite-section-content">
+              <ul>
+                <li>
+                  <a href="#" panel-name="test-xml-API_Suite" class="navigator-link ">
+                    <span>F:\REStAssuredWorkspace\Practise_Project\testng.xml</span>
+                  </a> <!-- navigator-link  -->
+                </li>
+                <li>
+                  <a href="#" panel-name="testlist-API_Suite" class="navigator-link ">
+                    <span class="test-stats">5 tests</span>
+                  </a> <!-- navigator-link  -->
+                </li>
+                <li>
+                  <a href="#" panel-name="group-API_Suite" class="navigator-link ">
+                    <span>0 groups</span>
+                  </a> <!-- navigator-link  -->
+                </li>
+                <li>
+                  <a href="#" panel-name="times-API_Suite" class="navigator-link ">
+                    <span>Times</span>
+                  </a> <!-- navigator-link  -->
+                </li>
+                <li>
+                  <a href="#" panel-name="reporter-API_Suite" class="navigator-link ">
+                    <span>Reporter output</span>
+                  </a> <!-- navigator-link  -->
+                </li>
+                <li>
+                  <a href="#" panel-name="ignored-methods-API_Suite" class="navigator-link ">
+                    <span>Ignored methods</span>
+                  </a> <!-- navigator-link  -->
+                </li>
+                <li>
+                  <a href="#" panel-name="chronological-API_Suite" class="navigator-link ">
+                    <span>Chronological view</span>
+                  </a> <!-- navigator-link  -->
+                </li>
+              </ul>
+            </div> <!-- suite-section-content -->
+            <div class="result-section">
+              <div class="suite-section-title">
+                <span>Results</span>
+              </div> <!-- suite-section-title -->
+              <div class="suite-section-content">
+                <ul>
+                  <li>
+                    <span class="method-stats">33 methods,   33 passed</span>
+                  </li>
+                  <li>
+                    <span class="method-list-title passed">Passed methods</span>
+                    <span class="show-or-hide-methods passed">
+                      <a href="#" panel-name="suite-API_Suite" class="hide-methods passed suite-API_Suite"> (hide)</a> <!-- hide-methods passed suite-API_Suite -->
+                      <a href="#" panel-name="suite-API_Suite" class="show-methods passed suite-API_Suite"> (show)</a> <!-- show-methods passed suite-API_Suite -->
+                    </span>
+                    <div class="method-list-content passed suite-API_Suite">
+                      <span>
+                        <img src="passed.png" width="3%"/>
+                        <a href="#" panel-name="suite-API_Suite" title="testcases.CartTests" class="method navigator-link" hash-for-method="CreateCart">CreateCart</a> <!-- method navigator-link -->
+                      </span>
+                      <br/>
+                      <span>
+                        <img src="passed.png" width="3%"/>
+                        <a href="#" panel-name="suite-API_Suite" title="testcases.CartTests" class="method navigator-link" hash-for-method="DeleteCart">DeleteCart</a> <!-- method navigator-link -->
+                      </span>
+                      <br/>
+                      <span>
+                        <img src="passed.png" width="3%"/>
+                        <a href="#" panel-name="suite-API_Suite" title="testcases.CartTests" class="method navigator-link" hash-for-method="UpdateCart">UpdateCart</a> <!-- method navigator-link -->
+                      </span>
+                      <br/>
+                      <span>
+                        <img src="passed.png" width="3%"/>
+                        <a href="#" panel-name="suite-API_Suite" title="testcases.ProductTests" class="method navigator-link" hash-for-method="createProduct">createProduct</a> <!-- method navigator-link -->
+                      </span>
+                      <br/>
+                      <span>
+                        <img src="passed.png" width="3%"/>
+                        <a href="#" panel-name="suite-API_Suite" title="testcases.UsersTests" class="method navigator-link" hash-for-method="createUser">createUser</a> <!-- method navigator-link -->
+                      </span>
+                      <br/>
+                      <span>
+                        <img src="passed.png" width="3%"/>
+                        <a href="#" panel-name="suite-API_Suite" title="testcases.ProductTests" class="method navigator-link" hash-for-method="deleteProduct">deleteProduct</a> <!-- method navigator-link -->
+                      </span>
+                      <br/>
+                      <span>
+                        <img src="passed.png" width="3%"/>
+                        <a href="#" panel-name="suite-API_Suite" title="testcases.UsersTests" class="method navigator-link" hash-for-method="deleteUser">deleteUser</a> <!-- method navigator-link -->
+                      </span>
+                      <br/>
+                      <span>
+                        <img src="passed.png" width="3%"/>
+                        <a href="#" panel-name="suite-API_Suite" title="testcases.ProductTests" class="method navigator-link" hash-for-method="getAllProduct">getAllProduct</a> <!-- method navigator-link -->
+                      </span>
+                      <br/>
+                      <span>
+                        <img src="passed.png" width="3%"/>
+                        <a href="#" panel-name="suite-API_Suite" title="testcases.CartTests" class="method navigator-link" hash-for-method="getAlllItems">getAlllItems</a> <!-- method navigator-link -->
+                      </span>
+                      <br/>
+                      <span>
+                        <img src="passed.png" width="3%"/>
+                        <a href="#" panel-name="suite-API_Suite" title="testcases.ProductTests" class="method navigator-link" hash-for-method="getDataByUsingLimit">getDataByUsingLimit</a> <!-- method navigator-link -->
+                      </span>
+                      <br/>
+                      <span>
+                        <img src="passed.png" width="3%"/>
+                        <a href="#" panel-name="suite-API_Suite" title="testcases.CartTests" class="method navigator-link" hash-for-method="getItemsFromId">getItemsFromId</a> <!-- method navigator-link -->
+                      </span>
+                      <br/>
+                      <span>
+                        <img src="passed.png" width="3%"/>
+                        <a href="#" panel-name="suite-API_Suite" title="testcases.CartTests" class="method navigator-link" hash-for-method="getItemsFromUserId">getItemsFromUserId</a> <!-- method navigator-link -->
+                      </span>
+                      <br/>
+                      <span>
+                        <img src="passed.png" width="3%"/>
+                        <a href="#" panel-name="suite-API_Suite" title="testcases.CartTests" class="method navigator-link" hash-for-method="getItemsWithLimit">getItemsWithLimit</a> <!-- method navigator-link -->
+                      </span>
+                      <br/>
+                      <span>
+                        <img src="passed.png" width="3%"/>
+                        <a href="#" panel-name="suite-API_Suite" title="testcases.CartTests" class="method navigator-link" hash-for-method="getItemsWithdAsc">getItemsWithdAsc</a> <!-- method navigator-link -->
+                      </span>
+                      <br/>
+                      <span>
+                        <img src="passed.png" width="3%"/>
+                        <a href="#" panel-name="suite-API_Suite" title="testcases.CartTests" class="method navigator-link" hash-for-method="getItemsWithdDsc">getItemsWithdDsc</a> <!-- method navigator-link -->
+                      </span>
+                      <br/>
+                      <span>
+                        <img src="passed.png" width="3%"/>
+                        <a href="#" panel-name="suite-API_Suite" title="testcases.CartTests" class="method navigator-link" hash-for-method="getItemsWithinRange">getItemsWithinRange</a> <!-- method navigator-link -->
+                      </span>
+                      <br/>
+                      <span>
+                        <img src="passed.png" width="3%"/>
+                        <a href="#" panel-name="suite-API_Suite" title="testcases.ProductTests" class="method navigator-link" hash-for-method="getProductByAscOrder">getProductByAscOrder</a> <!-- method navigator-link -->
+                      </span>
+                      <br/>
+                      <span>
+                        <img src="passed.png" width="3%"/>
+                        <a href="#" panel-name="suite-API_Suite" title="testcases.ProductTests" class="method navigator-link" hash-for-method="getProductByCatagories">getProductByCatagories</a> <!-- method navigator-link -->
+                      </span>
+                      <br/>
+                      <span>
+                        <img src="passed.png" width="3%"/>
+                        <a href="#" panel-name="suite-API_Suite" title="testcases.ProductTests" class="method navigator-link" hash-for-method="getProductByCatagoriesElectronic">getProductByCatagoriesElectronic</a> <!-- method navigator-link -->
+                      </span>
+                      <br/>
+                      <span>
+                        <img src="passed.png" width="3%"/>
+                        <a href="#" panel-name="suite-API_Suite" title="testcases.ProductTests" class="method navigator-link" hash-for-method="getProductByDescOrder">getProductByDescOrder</a> <!-- method navigator-link -->
+                      </span>
+                      <br/>
+                      <span>
+                        <img src="passed.png" width="3%"/>
+                        <a href="#" panel-name="suite-API_Suite" title="testcases.ProductTests" class="method navigator-link" hash-for-method="getSinelProductById">getSinelProductById</a> <!-- method navigator-link -->
+                      </span>
+                      <br/>
+                      <span>
+                        <img src="passed.png" width="3%"/>
+                        <a href="#" panel-name="suite-API_Suite" title="testcases.LoginTests" class="method navigator-link" hash-for-method="invalidTetstData">invalidTetstData</a> <!-- method navigator-link -->
+                      </span>
+                      <br/>
+                      <span>
+                        <img src="passed.png" width="3%"/>
+                        <a href="#" panel-name="suite-API_Suite" title="testcases.SchemaValidation" class="method navigator-link" hash-for-method="schemaValidationCart">schemaValidationCart</a> <!-- method navigator-link -->
+                      </span>
+                      <br/>
+                      <span>
+                        <img src="passed.png" width="3%"/>
+                        <a href="#" panel-name="suite-API_Suite" title="testcases.SchemaValidation" class="method navigator-link" hash-for-method="schemaValidationProduct">schemaValidationProduct</a> <!-- method navigator-link -->
+                      </span>
+                      <br/>
+                      <span>
+                        <img src="passed.png" width="3%"/>
+                        <a href="#" panel-name="suite-API_Suite" title="testcases.SchemaValidation" class="method navigator-link" hash-for-method="schemaValidationUser">schemaValidationUser</a> <!-- method navigator-link -->
+                      </span>
+                      <br/>
+                      <span>
+                        <img src="passed.png" width="3%"/>
+                        <a href="#" panel-name="suite-API_Suite" title="testcases.UsersTests" class="method navigator-link" hash-for-method="testGetAllTheUsers">testGetAllTheUsers</a> <!-- method navigator-link -->
+                      </span>
+                      <br/>
+                      <span>
+                        <img src="passed.png" width="3%"/>
+                        <a href="#" panel-name="suite-API_Suite" title="testcases.UsersTests" class="method navigator-link" hash-for-method="testGetUserByID">testGetUserByID</a> <!-- method navigator-link -->
+                      </span>
+                      <br/>
+                      <span>
+                        <img src="passed.png" width="3%"/>
+                        <a href="#" panel-name="suite-API_Suite" title="testcases.UsersTests" class="method navigator-link" hash-for-method="testGetUserWithLimit">testGetUserWithLimit</a> <!-- method navigator-link -->
+                      </span>
+                      <br/>
+                      <span>
+                        <img src="passed.png" width="3%"/>
+                        <a href="#" panel-name="suite-API_Suite" title="testcases.UsersTests" class="method navigator-link" hash-for-method="testGetUserWithOrder">testGetUserWithOrder</a> <!-- method navigator-link -->
+                      </span>
+                      <br/>
+                      <span>
+                        <img src="passed.png" width="3%"/>
+                        <a href="#" panel-name="suite-API_Suite" title="testcases.UsersTests" class="method navigator-link" hash-for-method="testGetUserWithOrderasc">testGetUserWithOrderasc</a> <!-- method navigator-link -->
+                      </span>
+                      <br/>
+                      <span>
+                        <img src="passed.png" width="3%"/>
+                        <a href="#" panel-name="suite-API_Suite" title="testcases.ProductTests" class="method navigator-link" hash-for-method="updateProduct">updateProduct</a> <!-- method navigator-link -->
+                      </span>
+                      <br/>
+                      <span>
+                        <img src="passed.png" width="3%"/>
+                        <a href="#" panel-name="suite-API_Suite" title="testcases.UsersTests" class="method navigator-link" hash-for-method="updateUser">updateUser</a> <!-- method navigator-link -->
+                      </span>
+                      <br/>
+                      <span>
+                        <img src="passed.png" width="3%"/>
+                        <a href="#" panel-name="suite-API_Suite" title="testcases.LoginTests" class="method navigator-link" hash-for-method="validTetstData">validTetstData</a> <!-- method navigator-link -->
+                      </span>
+                      <br/>
+                    </div> <!-- method-list-content passed suite-API_Suite -->
+                  </li>
+                </ul>
+              </div> <!-- suite-section-content -->
+            </div> <!-- result-section -->
+          </div> <!-- navigator-suite-content -->
+        </div> <!-- rounded-window -->
+      </div> <!-- suite -->
+    </div> <!-- navigator-root -->
+    <div class="wrapper">
+      <div class="main-panel-root">
+        <div panel-name="suite-API_Suite" class="panel API_Suite">
+          <div class="suite-API_Suite-class-passed">
+            <div class="main-panel-header rounded-window-top">
+              <img src="passed.png"/>
+              <span class="class-name">testcases.LoginTests</span>
+            </div> <!-- main-panel-header rounded-window-top -->
+            <div class="main-panel-content rounded-window-bottom">
+              <div class="method">
+                <div class="method-content">
+                  <a name="invalidTetstData">
+                  </a> <!-- invalidTetstData -->
+                  <span class="method-name">invalidTetstData</span>
+                </div> <!-- method-content -->
+              </div> <!-- method -->
+              <div class="method">
+                <div class="method-content">
+                  <a name="validTetstData">
+                  </a> <!-- validTetstData -->
+                  <span class="method-name">validTetstData</span>
+                </div> <!-- method-content -->
+              </div> <!-- method -->
+            </div> <!-- main-panel-content rounded-window-bottom -->
+          </div> <!-- suite-API_Suite-class-passed -->
+          <div class="suite-API_Suite-class-passed">
+            <div class="main-panel-header rounded-window-top">
+              <img src="passed.png"/>
+              <span class="class-name">testcases.SchemaValidation</span>
+            </div> <!-- main-panel-header rounded-window-top -->
+            <div class="main-panel-content rounded-window-bottom">
+              <div class="method">
+                <div class="method-content">
+                  <a name="schemaValidationCart">
+                  </a> <!-- schemaValidationCart -->
+                  <span class="method-name">schemaValidationCart</span>
+                </div> <!-- method-content -->
+              </div> <!-- method -->
+              <div class="method">
+                <div class="method-content">
+                  <a name="schemaValidationProduct">
+                  </a> <!-- schemaValidationProduct -->
+                  <span class="method-name">schemaValidationProduct</span>
+                </div> <!-- method-content -->
+              </div> <!-- method -->
+              <div class="method">
+                <div class="method-content">
+                  <a name="schemaValidationUser">
+                  </a> <!-- schemaValidationUser -->
+                  <span class="method-name">schemaValidationUser</span>
+                </div> <!-- method-content -->
+              </div> <!-- method -->
+            </div> <!-- main-panel-content rounded-window-bottom -->
+          </div> <!-- suite-API_Suite-class-passed -->
+          <div class="suite-API_Suite-class-passed">
+            <div class="main-panel-header rounded-window-top">
+              <img src="passed.png"/>
+              <span class="class-name">testcases.ProductTests</span>
+            </div> <!-- main-panel-header rounded-window-top -->
+            <div class="main-panel-content rounded-window-bottom">
+              <div class="method">
+                <div class="method-content">
+                  <a name="createProduct">
+                  </a> <!-- createProduct -->
+                  <span class="method-name">createProduct</span>
+                </div> <!-- method-content -->
+              </div> <!-- method -->
+              <div class="method">
+                <div class="method-content">
+                  <a name="deleteProduct">
+                  </a> <!-- deleteProduct -->
+                  <span class="method-name">deleteProduct</span>
+                </div> <!-- method-content -->
+              </div> <!-- method -->
+              <div class="method">
+                <div class="method-content">
+                  <a name="getAllProduct">
+                  </a> <!-- getAllProduct -->
+                  <span class="method-name">getAllProduct</span>
+                </div> <!-- method-content -->
+              </div> <!-- method -->
+              <div class="method">
+                <div class="method-content">
+                  <a name="getDataByUsingLimit">
+                  </a> <!-- getDataByUsingLimit -->
+                  <span class="method-name">getDataByUsingLimit</span>
+                </div> <!-- method-content -->
+              </div> <!-- method -->
+              <div class="method">
+                <div class="method-content">
+                  <a name="getProductByAscOrder">
+                  </a> <!-- getProductByAscOrder -->
+                  <span class="method-name">getProductByAscOrder</span>
+                </div> <!-- method-content -->
+              </div> <!-- method -->
+              <div class="method">
+                <div class="method-content">
+                  <a name="getProductByCatagories">
+                  </a> <!-- getProductByCatagories -->
+                  <span class="method-name">getProductByCatagories</span>
+                </div> <!-- method-content -->
+              </div> <!-- method -->
+              <div class="method">
+                <div class="method-content">
+                  <a name="getProductByCatagoriesElectronic">
+                  </a> <!-- getProductByCatagoriesElectronic -->
+                  <span class="method-name">getProductByCatagoriesElectronic</span>
+                </div> <!-- method-content -->
+              </div> <!-- method -->
+              <div class="method">
+                <div class="method-content">
+                  <a name="getProductByDescOrder">
+                  </a> <!-- getProductByDescOrder -->
+                  <span class="method-name">getProductByDescOrder</span>
+                </div> <!-- method-content -->
+              </div> <!-- method -->
+              <div class="method">
+                <div class="method-content">
+                  <a name="getSinelProductById">
+                  </a> <!-- getSinelProductById -->
+                  <span class="method-name">getSinelProductById</span>
+                </div> <!-- method-content -->
+              </div> <!-- method -->
+              <div class="method">
+                <div class="method-content">
+                  <a name="updateProduct">
+                  </a> <!-- updateProduct -->
+                  <span class="method-name">updateProduct</span>
+                </div> <!-- method-content -->
+              </div> <!-- method -->
+            </div> <!-- main-panel-content rounded-window-bottom -->
+          </div> <!-- suite-API_Suite-class-passed -->
+          <div class="suite-API_Suite-class-passed">
+            <div class="main-panel-header rounded-window-top">
+              <img src="passed.png"/>
+              <span class="class-name">testcases.UsersTests</span>
+            </div> <!-- main-panel-header rounded-window-top -->
+            <div class="main-panel-content rounded-window-bottom">
+              <div class="method">
+                <div class="method-content">
+                  <a name="createUser">
+                  </a> <!-- createUser -->
+                  <span class="method-name">createUser</span>
+                </div> <!-- method-content -->
+              </div> <!-- method -->
+              <div class="method">
+                <div class="method-content">
+                  <a name="deleteUser">
+                  </a> <!-- deleteUser -->
+                  <span class="method-name">deleteUser</span>
+                </div> <!-- method-content -->
+              </div> <!-- method -->
+              <div class="method">
+                <div class="method-content">
+                  <a name="testGetAllTheUsers">
+                  </a> <!-- testGetAllTheUsers -->
+                  <span class="method-name">testGetAllTheUsers</span>
+                </div> <!-- method-content -->
+              </div> <!-- method -->
+              <div class="method">
+                <div class="method-content">
+                  <a name="testGetUserByID">
+                  </a> <!-- testGetUserByID -->
+                  <span class="method-name">testGetUserByID</span>
+                </div> <!-- method-content -->
+              </div> <!-- method -->
+              <div class="method">
+                <div class="method-content">
+                  <a name="testGetUserWithLimit">
+                  </a> <!-- testGetUserWithLimit -->
+                  <span class="method-name">testGetUserWithLimit</span>
+                </div> <!-- method-content -->
+              </div> <!-- method -->
+              <div class="method">
+                <div class="method-content">
+                  <a name="testGetUserWithOrder">
+                  </a> <!-- testGetUserWithOrder -->
+                  <span class="method-name">testGetUserWithOrder</span>
+                </div> <!-- method-content -->
+              </div> <!-- method -->
+              <div class="method">
+                <div class="method-content">
+                  <a name="testGetUserWithOrderasc">
+                  </a> <!-- testGetUserWithOrderasc -->
+                  <span class="method-name">testGetUserWithOrderasc</span>
+                </div> <!-- method-content -->
+              </div> <!-- method -->
+              <div class="method">
+                <div class="method-content">
+                  <a name="updateUser">
+                  </a> <!-- updateUser -->
+                  <span class="method-name">updateUser</span>
+                </div> <!-- method-content -->
+              </div> <!-- method -->
+            </div> <!-- main-panel-content rounded-window-bottom -->
+          </div> <!-- suite-API_Suite-class-passed -->
+          <div class="suite-API_Suite-class-passed">
+            <div class="main-panel-header rounded-window-top">
+              <img src="passed.png"/>
+              <span class="class-name">testcases.CartTests</span>
+            </div> <!-- main-panel-header rounded-window-top -->
+            <div class="main-panel-content rounded-window-bottom">
+              <div class="method">
+                <div class="method-content">
+                  <a name="CreateCart">
+                  </a> <!-- CreateCart -->
+                  <span class="method-name">CreateCart</span>
+                </div> <!-- method-content -->
+              </div> <!-- method -->
+              <div class="method">
+                <div class="method-content">
+                  <a name="DeleteCart">
+                  </a> <!-- DeleteCart -->
+                  <span class="method-name">DeleteCart</span>
+                </div> <!-- method-content -->
+              </div> <!-- method -->
+              <div class="method">
+                <div class="method-content">
+                  <a name="UpdateCart">
+                  </a> <!-- UpdateCart -->
+                  <span class="method-name">UpdateCart</span>
+                </div> <!-- method-content -->
+              </div> <!-- method -->
+              <div class="method">
+                <div class="method-content">
+                  <a name="getAlllItems">
+                  </a> <!-- getAlllItems -->
+                  <span class="method-name">getAlllItems</span>
+                </div> <!-- method-content -->
+              </div> <!-- method -->
+              <div class="method">
+                <div class="method-content">
+                  <a name="getItemsFromId">
+                  </a> <!-- getItemsFromId -->
+                  <span class="method-name">getItemsFromId</span>
+                </div> <!-- method-content -->
+              </div> <!-- method -->
+              <div class="method">
+                <div class="method-content">
+                  <a name="getItemsFromUserId">
+                  </a> <!-- getItemsFromUserId -->
+                  <span class="method-name">getItemsFromUserId</span>
+                </div> <!-- method-content -->
+              </div> <!-- method -->
+              <div class="method">
+                <div class="method-content">
+                  <a name="getItemsWithLimit">
+                  </a> <!-- getItemsWithLimit -->
+                  <span class="method-name">getItemsWithLimit</span>
+                </div> <!-- method-content -->
+              </div> <!-- method -->
+              <div class="method">
+                <div class="method-content">
+                  <a name="getItemsWithdAsc">
+                  </a> <!-- getItemsWithdAsc -->
+                  <span class="method-name">getItemsWithdAsc</span>
+                </div> <!-- method-content -->
+              </div> <!-- method -->
+              <div class="method">
+                <div class="method-content">
+                  <a name="getItemsWithdDsc">
+                  </a> <!-- getItemsWithdDsc -->
+                  <span class="method-name">getItemsWithdDsc</span>
+                </div> <!-- method-content -->
+              </div> <!-- method -->
+              <div class="method">
+                <div class="method-content">
+                  <a name="getItemsWithinRange">
+                  </a> <!-- getItemsWithinRange -->
+                  <span class="method-name">getItemsWithinRange</span>
+                </div> <!-- method-content -->
+              </div> <!-- method -->
+            </div> <!-- main-panel-content rounded-window-bottom -->
+          </div> <!-- suite-API_Suite-class-passed -->
+        </div> <!-- panel API_Suite -->
+        <div panel-name="test-xml-API_Suite" class="panel">
+          <div class="main-panel-header rounded-window-top">
+            <span class="header-content">F:\REStAssuredWorkspace\Practise_Project\testng.xml</span>
+          </div> <!-- main-panel-header rounded-window-top -->
+          <div class="main-panel-content rounded-window-bottom">
+            <pre>
+&lt;?xml version=&quot;1.0&quot; encoding=&quot;UTF-8&quot;?&gt;
+&lt;!DOCTYPE suite SYSTEM &quot;https://testng.org/testng-1.0.dtd&quot;&gt;
+&lt;suite thread-count=&quot;4&quot; parallel=&quot;classes&quot; name=&quot;API Suite&quot; guice-stage=&quot;DEVELOPMENT&quot; verbose=&quot;0&quot;&gt;
+  &lt;listeners&gt;
+    &lt;listener class-name=&quot;utils.ExtentReporter&quot;/&gt;
+  &lt;/listeners&gt;
+  &lt;test thread-count=&quot;4&quot; parallel=&quot;classes&quot; name=&quot;ProductTest&quot; verbose=&quot;0&quot;&gt;
+    &lt;classes&gt;
+      &lt;class name=&quot;testcases.ProductTests&quot;/&gt;
+    &lt;/classes&gt;
+  &lt;/test&gt; &lt;!-- ProductTest --&gt;
+  &lt;test thread-count=&quot;4&quot; parallel=&quot;classes&quot; name=&quot;UserTest&quot; verbose=&quot;0&quot;&gt;
+    &lt;classes&gt;
+      &lt;class name=&quot;testcases.UsersTests&quot;/&gt;
+    &lt;/classes&gt;
+  &lt;/test&gt; &lt;!-- UserTest --&gt;
+  &lt;test thread-count=&quot;4&quot; parallel=&quot;classes&quot; name=&quot;CartTest&quot; verbose=&quot;0&quot;&gt;
+    &lt;classes&gt;
+      &lt;class name=&quot;testcases.CartTests&quot;/&gt;
+    &lt;/classes&gt;
+  &lt;/test&gt; &lt;!-- CartTest --&gt;
+  &lt;test thread-count=&quot;4&quot; parallel=&quot;classes&quot; name=&quot;AuthTest&quot; verbose=&quot;0&quot;&gt;
+    &lt;classes&gt;
+      &lt;class name=&quot;testcases.LoginTests&quot;/&gt;
+    &lt;/classes&gt;
+  &lt;/test&gt; &lt;!-- AuthTest --&gt;
+  &lt;test thread-count=&quot;4&quot; parallel=&quot;classes&quot; name=&quot;SchemaValidationTest&quot; verbose=&quot;0&quot;&gt;
+    &lt;classes&gt;
+      &lt;class name=&quot;testcases.SchemaValidation&quot;/&gt;
+    &lt;/classes&gt;
+  &lt;/test&gt; &lt;!-- SchemaValidationTest --&gt;
+&lt;/suite&gt; &lt;!-- API Suite --&gt;
+            </pre>
+          </div> <!-- main-panel-content rounded-window-bottom -->
+        </div> <!-- panel -->
+        <div panel-name="testlist-API_Suite" class="panel">
+          <div class="main-panel-header rounded-window-top">
+            <span class="header-content">Tests for API Suite</span>
+          </div> <!-- main-panel-header rounded-window-top -->
+          <div class="main-panel-content rounded-window-bottom">
+            <ul>
+              <li>
+                <span class="test-name">ProductTest (1 class)</span>
+              </li>
+              <li>
+                <span class="test-name">UserTest (1 class)</span>
+              </li>
+              <li>
+                <span class="test-name">CartTest (1 class)</span>
+              </li>
+              <li>
+                <span class="test-name">AuthTest (1 class)</span>
+              </li>
+              <li>
+                <span class="test-name">SchemaValidationTest (1 class)</span>
+              </li>
+            </ul>
+          </div> <!-- main-panel-content rounded-window-bottom -->
+        </div> <!-- panel -->
+        <div panel-name="group-API_Suite" class="panel">
+          <div class="main-panel-header rounded-window-top">
+            <span class="header-content">Groups for API Suite</span>
+          </div> <!-- main-panel-header rounded-window-top -->
+          <div class="main-panel-content rounded-window-bottom">
+          </div> <!-- main-panel-content rounded-window-bottom -->
+        </div> <!-- panel -->
+        <div panel-name="times-API_Suite" class="panel">
+          <div class="main-panel-header rounded-window-top">
+            <span class="header-content">Times for API Suite</span>
+          </div> <!-- main-panel-header rounded-window-top -->
+          <div class="main-panel-content rounded-window-bottom">
+            <div class="times-div">
+              <script type="text/javascript">
+suiteTableInitFunctions.push('tableData_API_Suite');
+function tableData_API_Suite() {
+var data = new google.visualization.DataTable();
+data.addColumn('number', 'Number');
+data.addColumn('string', 'Method');
+data.addColumn('string', 'Class');
+data.addColumn('number', 'Time (ms)');
+data.addRows(33);
+data.setCell(0, 0, 0)
+data.setCell(0, 1, 'createProduct')
+data.setCell(0, 2, 'testcases.ProductTests')
+data.setCell(0, 3, 9052);
+data.setCell(1, 0, 1)
+data.setCell(1, 1, 'createUser')
+data.setCell(1, 2, 'testcases.UsersTests')
+data.setCell(1, 3, 2834);
+data.setCell(2, 0, 2)
+data.setCell(2, 1, 'deleteProduct')
+data.setCell(2, 2, 'testcases.ProductTests')
+data.setCell(2, 3, 2299);
+data.setCell(3, 0, 3)
+data.setCell(3, 1, 'UpdateCart')
+data.setCell(3, 2, 'testcases.CartTests')
+data.setCell(3, 3, 2296);
+data.setCell(4, 0, 4)
+data.setCell(4, 1, 'testGetUserWithLimit')
+data.setCell(4, 2, 'testcases.UsersTests')
+data.setCell(4, 3, 2008);
+data.setCell(5, 0, 5)
+data.setCell(5, 1, 'testGetUserByID')
+data.setCell(5, 2, 'testcases.UsersTests')
+data.setCell(5, 3, 1893);
+data.setCell(6, 0, 6)
+data.setCell(6, 1, 'deleteUser')
+data.setCell(6, 2, 'testcases.UsersTests')
+data.setCell(6, 3, 1888);
+data.setCell(7, 0, 7)
+data.setCell(7, 1, 'invalidTetstData')
+data.setCell(7, 2, 'testcases.LoginTests')
+data.setCell(7, 3, 1622);
+data.setCell(8, 0, 8)
+data.setCell(8, 1, 'schemaValidationCart')
+data.setCell(8, 2, 'testcases.SchemaValidation')
+data.setCell(8, 3, 1329);
+data.setCell(9, 0, 9)
+data.setCell(9, 1, 'getDataByUsingLimit')
+data.setCell(9, 2, 'testcases.ProductTests')
+data.setCell(9, 3, 1299);
+data.setCell(10, 0, 10)
+data.setCell(10, 1, 'CreateCart')
+data.setCell(10, 2, 'testcases.CartTests')
+data.setCell(10, 3, 978);
+data.setCell(11, 0, 11)
+data.setCell(11, 1, 'getProductByAscOrder')
+data.setCell(11, 2, 'testcases.ProductTests')
+data.setCell(11, 3, 963);
+data.setCell(12, 0, 12)
+data.setCell(12, 1, 'testGetAllTheUsers')
+data.setCell(12, 2, 'testcases.UsersTests')
+data.setCell(12, 3, 955);
+data.setCell(13, 0, 13)
+data.setCell(13, 1, 'getAllProduct')
+data.setCell(13, 2, 'testcases.ProductTests')
+data.setCell(13, 3, 953);
+data.setCell(14, 0, 14)
+data.setCell(14, 1, 'getProductByCatagoriesElectronic')
+data.setCell(14, 2, 'testcases.ProductTests')
+data.setCell(14, 3, 936);
+data.setCell(15, 0, 15)
+data.setCell(15, 1, 'testGetUserWithOrderasc')
+data.setCell(15, 2, 'testcases.UsersTests')
+data.setCell(15, 3, 919);
+data.setCell(16, 0, 16)
+data.setCell(16, 1, 'getItemsWithinRange')
+data.setCell(16, 2, 'testcases.CartTests')
+data.setCell(16, 3, 869);
+data.setCell(17, 0, 17)
+data.setCell(17, 1, 'validTetstData')
+data.setCell(17, 2, 'testcases.LoginTests')
+data.setCell(17, 3, 859);
+data.setCell(18, 0, 18)
+data.setCell(18, 1, 'getProductByDescOrder')
+data.setCell(18, 2, 'testcases.ProductTests')
+data.setCell(18, 3, 848);
+data.setCell(19, 0, 19)
+data.setCell(19, 1, 'getProductByCatagories')
+data.setCell(19, 2, 'testcases.ProductTests')
+data.setCell(19, 3, 825);
+data.setCell(20, 0, 20)
+data.setCell(20, 1, 'getItemsFromUserId')
+data.setCell(20, 2, 'testcases.CartTests')
+data.setCell(20, 3, 791);
+data.setCell(21, 0, 21)
+data.setCell(21, 1, 'getItemsWithdDsc')
+data.setCell(21, 2, 'testcases.CartTests')
+data.setCell(21, 3, 788);
+data.setCell(22, 0, 22)
+data.setCell(22, 1, 'getSinelProductById')
+data.setCell(22, 2, 'testcases.ProductTests')
+data.setCell(22, 3, 784);
+data.setCell(23, 0, 23)
+data.setCell(23, 1, 'testGetUserWithOrder')
+data.setCell(23, 2, 'testcases.UsersTests')
+data.setCell(23, 3, 747);
+data.setCell(24, 0, 24)
+data.setCell(24, 1, 'getItemsFromId')
+data.setCell(24, 2, 'testcases.CartTests')
+data.setCell(24, 3, 735);
+data.setCell(25, 0, 25)
+data.setCell(25, 1, 'schemaValidationUser')
+data.setCell(25, 2, 'testcases.SchemaValidation')
+data.setCell(25, 3, 718);
+data.setCell(26, 0, 26)
+data.setCell(26, 1, 'updateUser')
+data.setCell(26, 2, 'testcases.UsersTests')
+data.setCell(26, 3, 716);
+data.setCell(27, 0, 27)
+data.setCell(27, 1, 'DeleteCart')
+data.setCell(27, 2, 'testcases.CartTests')
+data.setCell(27, 3, 701);
+data.setCell(28, 0, 28)
+data.setCell(28, 1, 'getAlllItems')
+data.setCell(28, 2, 'testcases.CartTests')
+data.setCell(28, 3, 695);
+data.setCell(29, 0, 29)
+data.setCell(29, 1, 'getItemsWithLimit')
+data.setCell(29, 2, 'testcases.CartTests')
+data.setCell(29, 3, 670);
+data.setCell(30, 0, 30)
+data.setCell(30, 1, 'getItemsWithdAsc')
+data.setCell(30, 2, 'testcases.CartTests')
+data.setCell(30, 3, 653);
+data.setCell(31, 0, 31)
+data.setCell(31, 1, 'updateProduct')
+data.setCell(31, 2, 'testcases.ProductTests')
+data.setCell(31, 3, 587);
+data.setCell(32, 0, 32)
+data.setCell(32, 1, 'schemaValidationProduct')
+data.setCell(32, 2, 'testcases.SchemaValidation')
+data.setCell(32, 3, 556);
+window.suiteTableData['API_Suite']= { tableData: data, tableDiv: 'times-div-API_Suite'}
+return data;
+}
+              </script>
+              <span class="suite-total-time">Total running time: 44 seconds</span>
+              <div id="times-div-API_Suite">
+              </div> <!-- times-div-API_Suite -->
+            </div> <!-- times-div -->
+          </div> <!-- main-panel-content rounded-window-bottom -->
+        </div> <!-- panel -->
+        <div panel-name="reporter-API_Suite" class="panel">
+          <div class="main-panel-header rounded-window-top">
+            <span class="header-content">Reporter output for API Suite</span>
+          </div> <!-- main-panel-header rounded-window-top -->
+          <div class="main-panel-content rounded-window-bottom">
+          </div> <!-- main-panel-content rounded-window-bottom -->
+        </div> <!-- panel -->
+        <div panel-name="ignored-methods-API_Suite" class="panel">
+          <div class="main-panel-header rounded-window-top">
+            <span class="header-content">0 ignored methods</span>
+          </div> <!-- main-panel-header rounded-window-top -->
+          <div class="main-panel-content rounded-window-bottom">
+          </div> <!-- main-panel-content rounded-window-bottom -->
+        </div> <!-- panel -->
+        <div panel-name="chronological-API_Suite" class="panel">
+          <div class="main-panel-header rounded-window-top">
+            <span class="header-content">Methods in chronological order</span>
+          </div> <!-- main-panel-header rounded-window-top -->
+          <div class="main-panel-content rounded-window-bottom">
+            <div class="chronological-class">
+              <div class="chronological-class-name">testcases.ProductTests</div> <!-- chronological-class-name -->
+              <div class="configuration-class before">
+                <span class="method-name">setup</span>
+                <span class="method-start">0 ms</span>
+              </div> <!-- configuration-class before -->
+              <div class="test-method">
+                <span class="method-name">createProduct</span>
+                <span class="method-start">422 ms</span>
+              </div> <!-- test-method -->
+              <div class="test-method">
+                <span class="method-name">deleteProduct</span>
+                <span class="method-start">9548 ms</span>
+              </div> <!-- test-method -->
+              <div class="test-method">
+                <span class="method-name">getAllProduct</span>
+                <span class="method-start">11853 ms</span>
+              </div> <!-- test-method -->
+              <div class="test-method">
+                <span class="method-name">getDataByUsingLimit</span>
+                <span class="method-start">12808 ms</span>
+              </div> <!-- test-method -->
+              <div class="test-method">
+                <span class="method-name">getProductByAscOrder</span>
+                <span class="method-start">14110 ms</span>
+              </div> <!-- test-method -->
+              <div class="test-method">
+                <span class="method-name">getProductByCatagories</span>
+                <span class="method-start">15075 ms</span>
+              </div> <!-- test-method -->
+              <div class="test-method">
+                <span class="method-name">getProductByCatagoriesElectronic</span>
+                <span class="method-start">15904 ms</span>
+              </div> <!-- test-method -->
+              <div class="test-method">
+                <span class="method-name">getProductByDescOrder</span>
+                <span class="method-start">16843 ms</span>
+              </div> <!-- test-method -->
+              <div class="test-method">
+                <span class="method-name">getSinelProductById</span>
+                <span class="method-start">17695 ms</span>
+              </div> <!-- test-method -->
+              <div class="test-method">
+                <span class="method-name">updateProduct</span>
+                <span class="method-start">18484 ms</span>
+              </div> <!-- test-method -->
+            </div> <!-- chronological-class -->
+            <div class="chronological-class">
+              <div class="chronological-class-name">testcases.UsersTests</div> <!-- chronological-class-name -->
+              <div class="configuration-class before">
+                <span class="method-name">setup</span>
+                <span class="method-start">19456 ms</span>
+              </div> <!-- configuration-class before -->
+              <div class="test-method">
+                <span class="method-name">createUser</span>
+                <span class="method-start">19457 ms</span>
+              </div> <!-- test-method -->
+              <div class="test-method">
+                <span class="method-name">deleteUser</span>
+                <span class="method-start">22297 ms</span>
+              </div> <!-- test-method -->
+              <div class="test-method">
+                <span class="method-name">testGetAllTheUsers</span>
+                <span class="method-start">24190 ms</span>
+              </div> <!-- test-method -->
+              <div class="test-method">
+                <span class="method-name">testGetUserByID</span>
+                <span class="method-start">25148 ms</span>
+              </div> <!-- test-method -->
+              <div class="test-method">
+                <span class="method-name">testGetUserWithLimit</span>
+                <span class="method-start">27043 ms</span>
+              </div> <!-- test-method -->
+              <div class="test-method">
+                <span class="method-name">testGetUserWithOrder</span>
+                <span class="method-start">29054 ms</span>
+              </div> <!-- test-method -->
+              <div class="test-method">
+                <span class="method-name">testGetUserWithOrderasc</span>
+                <span class="method-start">29806 ms</span>
+              </div> <!-- test-method -->
+              <div class="test-method">
+                <span class="method-name">updateUser</span>
+                <span class="method-start">30729 ms</span>
+              </div> <!-- test-method -->
+            </div> <!-- chronological-class -->
+            <div class="chronological-class">
+              <div class="chronological-class-name">testcases.CartTests</div> <!-- chronological-class-name -->
+              <div class="configuration-class before">
+                <span class="method-name">setup</span>
+                <span class="method-start">31518 ms</span>
+              </div> <!-- configuration-class before -->
+              <div class="test-method">
+                <span class="method-name">CreateCart</span>
+                <span class="method-start">31519 ms</span>
+              </div> <!-- test-method -->
+              <div class="test-method">
+                <span class="method-name">DeleteCart</span>
+                <span class="method-start">32499 ms</span>
+              </div> <!-- test-method -->
+              <div class="test-method">
+                <span class="method-name">UpdateCart</span>
+                <span class="method-start">33204 ms</span>
+              </div> <!-- test-method -->
+              <div class="test-method">
+                <span class="method-name">getAlllItems</span>
+                <span class="method-start">35506 ms</span>
+              </div> <!-- test-method -->
+              <div class="test-method">
+                <span class="method-name">getItemsFromId</span>
+                <span class="method-start">36204 ms</span>
+              </div> <!-- test-method -->
+              <div class="test-method">
+                <span class="method-name">getItemsFromUserId</span>
+                <span class="method-start">36942 ms</span>
+              </div> <!-- test-method -->
+              <div class="test-method">
+                <span class="method-name">getItemsWithLimit</span>
+                <span class="method-start">37736 ms</span>
+              </div> <!-- test-method -->
+              <div class="test-method">
+                <span class="method-name">getItemsWithdAsc</span>
+                <span class="method-start">38409 ms</span>
+              </div> <!-- test-method -->
+              <div class="test-method">
+                <span class="method-name">getItemsWithdDsc</span>
+                <span class="method-start">39064 ms</span>
+              </div> <!-- test-method -->
+              <div class="test-method">
+                <span class="method-name">getItemsWithinRange</span>
+                <span class="method-start">39855 ms</span>
+              </div> <!-- test-method -->
+            </div> <!-- chronological-class -->
+            <div class="chronological-class">
+              <div class="chronological-class-name">testcases.LoginTests</div> <!-- chronological-class-name -->
+              <div class="configuration-class before">
+                <span class="method-name">setup</span>
+                <span class="method-start">40777 ms</span>
+              </div> <!-- configuration-class before -->
+              <div class="test-method">
+                <span class="method-name">invalidTetstData</span>
+                <span class="method-start">40779 ms</span>
+              </div> <!-- test-method -->
+              <div class="test-method">
+                <span class="method-name">validTetstData</span>
+                <span class="method-start">42403 ms</span>
+              </div> <!-- test-method -->
+            </div> <!-- chronological-class -->
+            <div class="chronological-class">
+              <div class="chronological-class-name">testcases.SchemaValidation</div> <!-- chronological-class-name -->
+              <div class="configuration-class before">
+                <span class="method-name">setup</span>
+                <span class="method-start">43304 ms</span>
+              </div> <!-- configuration-class before -->
+              <div class="test-method">
+                <span class="method-name">schemaValidationCart</span>
+                <span class="method-start">43305 ms</span>
+              </div> <!-- test-method -->
+              <div class="test-method">
+                <span class="method-name">schemaValidationProduct</span>
+                <span class="method-start">44637 ms</span>
+              </div> <!-- test-method -->
+              <div class="test-method">
+                <span class="method-name">schemaValidationUser</span>
+                <span class="method-start">45195 ms</span>
+              </div> <!-- test-method -->
+          </div> <!-- main-panel-content rounded-window-bottom -->
+        </div> <!-- panel -->
+      </div> <!-- main-panel-root -->
+    </div> <!-- wrapper -->
+  </body>
+<script type="text/javascript" src="testng-reports2.js"></script>
+</html>
